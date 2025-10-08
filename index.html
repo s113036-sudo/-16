@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>俄羅斯方塊</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>俄羅斯方塊</h1>
+    <div id="game-container">
+        <canvas id="tetris" width="240" height="400"></canvas>
+        <div id="info">
+            <h2>分數</h2>
+            <p id="score">0</p>
+            <h2>下一塊</h2>
+            <canvas id="next" width="80" height="80"></canvas>
+            <h2>保留</h2>
+            <canvas id="hold" width="80" height="80"></canvas>
+            <button id="start-button">開始遊戲</button>
+            <button id="pause-button">暫停</button>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
